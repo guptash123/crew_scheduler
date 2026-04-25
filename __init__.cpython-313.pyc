@@ -1,0 +1,6 @@
+date,flight_duty_start_time,flight_start_time,flight_end_time,flight_duty_end_time,flight_time,flight_duty_time,departure_airport,arrival_airport,aircraft,required_crew
+2025-06-01,08:00,08:30,11:00,11:30,2.5,3.5,JFK,LAX,N123AA,2
+2025-06-01,12:30,13:00,15:00,15:30,2.0,3.0,LAX,ORD,N456BB,3
+2025-06-02,09:00,09:30,12:00,12:30,2.5,3.5,ORD,JFK,N789CC,3
+2025-06-03,07:00,07:30,10:00,10:30,2.5,3.5,JFK,BOS,N123AA,3
+2025-06-04,06:00,06:30,08:30,09:00,2.0,3.0,BOS,LAX,N456BB,3

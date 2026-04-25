@@ -1,0 +1,4 @@
+registration,model,min_crew,min_cabin_crew,num_captains,num_fo,time_format
+N123AA,Airbus A320,2,3,2,2,24hr
+N456BB,Airbus A320,2,4,3,3,24hr
+N789CC,Bombardier Q400,2,2,1,1,24hr

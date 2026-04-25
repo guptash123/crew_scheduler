@@ -1,0 +1,9 @@
+class Airport:
+    def __init__(self, name, city, country, iata, icao, is_critical, gmt):
+        self.name = name
+        self.city = city
+        self.country = country
+        self.iata = iata
+        self.icao = icao
+        self.is_critical = is_critical
+        self.gmt = gmt

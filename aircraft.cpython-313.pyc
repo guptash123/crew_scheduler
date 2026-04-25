@@ -1,0 +1,4 @@
+name,flight_type,report_fw_cockpit,post_fw_cockpit,report_rw_cockpit,post_rw_cockpit,report_cabin,post_cabin
+Domestic Short Haul,Fixed Wing,1.0,0.5,0.5,0.25,0.75,0.5
+Domestic Long Haul,Fixed Wing,1.5,0.75,0.75,0.5,1.0,0.75
+International,Fixed Wing,2.0,1.0,1.0,0.75,1.5,1.0

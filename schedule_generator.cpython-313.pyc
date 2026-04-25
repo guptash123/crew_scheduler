@@ -1,0 +1,38 @@
+{
+    "2025-06-01 JFK-LAX": {
+        "crew": [
+            "Alice Smith",
+            "Carol Lee"
+        ],
+        "cost": 0
+    },
+    "2025-06-01 LAX-ORD": {
+        "crew": [
+            "Alice Smith",
+            "Carol Lee",
+            "Bob Johnson"
+        ],
+        "cost": 1
+    },
+    "2025-06-02 ORD-JFK": {
+        "crew": [],
+        "cost": null,
+        "reasons": []
+    },
+    "2025-06-03 JFK-BOS": {
+        "crew": [
+            "Alice Smith",
+            "Bob Johnson",
+            "Carol Lee"
+        ],
+        "cost": 3
+    },
+    "2025-06-04 BOS-LAX": {
+        "crew": [
+            "Alice Smith",
+            "Bob Johnson",
+            "Carol Lee"
+        ],
+        "cost": 0
+    }
+}

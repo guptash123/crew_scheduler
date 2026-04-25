@@ -1,0 +1,11 @@
+class Regulation:
+    def __init__(self):
+        self.rules = {
+            '121.505': {'2P': 16, '3P': 18, '4P': 20},
+            '121.503': {'2P': 8, '3P': 12, '4P': 16, '30D': 100, '365D': 1000, 'Weekly': 168},
+            '121.521': {'90D': 300, 'RestUnder12': 18},
+            '121.523': {'Max': 350, 'RestOver12': 16},
+        }
+
+    def get_limit(self, rule, key):
+        return self.rules.get(rule, {}).get(key, None)

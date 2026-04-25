@@ -1,0 +1,9 @@
+class Aircraft:
+    def __init__(self, registration, model, min_crew, min_cabin_crew, num_captains, num_fo, time_format):
+        self.registration = registration
+        self.model = model
+        self.min_crew = min_crew
+        self.min_cabin_crew = min_cabin_crew
+        self.num_captains = num_captains
+        self.num_fo = num_fo
+        self.time_format = time_format

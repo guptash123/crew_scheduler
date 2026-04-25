@@ -1,0 +1,17 @@
+from scheduler.crew_scheduler import CrewScheduler
+from utils.data_loader import load_sectors, load_crew, load_aircrafts, load_airports
+import json
+
+def run_schedule():
+    sectors = load_sectors()
+    crew_list = load_crew()
+    aircrafts = load_aircrafts()
+    airports = load_airports()
+    scheduler = CrewScheduler(sectors, crew_list, aircrafts, airports)
+    schedule = scheduler.assign_crew()
+    with open("output/crew_schedule.json", "w") as f:
+        json.dump(schedule, f, indent=4)
+    print("Schedule generated in output/crew_schedule.json")
+
+if __name__ == '__main__':
+    run_schedule()
